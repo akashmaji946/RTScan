@@ -1,0 +1,465 @@
+N = 100000000, DISTRIBUTION: 0, K: 16
+initing data by random
+[+] encoding column 0
+[+] report Map: 64
+[+] intervalPerObject: 1
+[+] set encodeMap
+[+] reset dataset
+
+[+] encoding column 1
+[+] report Map: 64
+[+] intervalPerObject: 1
+[+] set encodeMap
+[+] reset dataset
+
+[+] encoding column 2
+[+] report Map: 64
+[+] intervalPerObject: 1
+[+] set encodeMap
+[+] reset dataset
+
+Bindex data min: 0  max: 99999999
+Set areaStartValues[0]: 0.028
+Build FV[0]: 559.953
+Bindex data min: 0  max: 99999999
+Set areaStartValues[1]: 0.029
+Build FV[1]: 506.091
+Bindex data min: 0  max: 99999999
+Set areaStartValues[2]: 0.05
+Build FV[2]: 512.361
+[Mem] Uniform Encoding CPU memery used(MB): 333.98
+[Mem] Sieve Bit Vector used(MB): 519
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  83334.000000
+ray_interval                83334.000000
+[OptiX] range: 0 99999999 0 99999999 0 99999999 
+epsilon: 0
+Final GAS size: 1905.561646 MB
+[Time] initializeOptix: 436.157 ms
+[Time] transferBasicData: 205.625 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 4214
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 11
+input [operator] [target_l] [target_r] (1/3)
+lt 0
+[ENCODE] 0
+input [operator] [target_l] [target_r] (2/3)
+lt 0
+[ENCODE] 0
+input [operator] [target_l] [target_r] (3/3)
+lt 0
+[ENCODE] 0
+input [operator] [target_l] [target_r] (1/3)
+lt 7
+[ENCODE] 10937500
+input [operator] [target_l] [target_r] (2/3)
+lt 7
+[ENCODE] 10937500
+input [operator] [target_l] [target_r] (3/3)
+lt 7
+[ENCODE] 10937500
+input [operator] [target_l] [target_r] (1/3)
+lt 13
+[ENCODE] 20312500
+input [operator] [target_l] [target_r] (2/3)
+lt 13
+[ENCODE] 20312500
+input [operator] [target_l] [target_r] (3/3)
+lt 13
+[ENCODE] 20312500
+input [operator] [target_l] [target_r] (1/3)
+lt 19
+[ENCODE] 29687500
+input [operator] [target_l] [target_r] (2/3)
+lt 19
+[ENCODE] 29687500
+input [operator] [target_l] [target_r] (3/3)
+lt 19
+[ENCODE] 29687500
+input [operator] [target_l] [target_r] (1/3)
+lt 26
+[ENCODE] 40625000
+input [operator] [target_l] [target_r] (2/3)
+lt 26
+[ENCODE] 40625000
+input [operator] [target_l] [target_r] (3/3)
+lt 26
+[ENCODE] 40625000
+input [operator] [target_l] [target_r] (1/3)
+lt 33
+[ENCODE] 51562500
+input [operator] [target_l] [target_r] (2/3)
+lt 33
+[ENCODE] 51562500
+input [operator] [target_l] [target_r] (3/3)
+lt 33
+[ENCODE] 51562500
+input [operator] [target_l] [target_r] (1/3)
+lt 39
+[ENCODE] 60937500
+input [operator] [target_l] [target_r] (2/3)
+lt 39
+[ENCODE] 60937500
+input [operator] [target_l] [target_r] (3/3)
+lt 39
+[ENCODE] 60937500
+input [operator] [target_l] [target_r] (1/3)
+lt 45
+[ENCODE] 70312500
+input [operator] [target_l] [target_r] (2/3)
+lt 45
+[ENCODE] 70312500
+input [operator] [target_l] [target_r] (3/3)
+lt 45
+[ENCODE] 70312500
+input [operator] [target_l] [target_r] (1/3)
+lt 51
+[ENCODE] 79687500
+input [operator] [target_l] [target_r] (2/3)
+lt 51
+[ENCODE] 79687500
+input [operator] [target_l] [target_r] (3/3)
+lt 51
+[ENCODE] 79687500
+input [operator] [target_l] [target_r] (1/3)
+lt 58
+[ENCODE] 90625000
+input [operator] [target_l] [target_r] (2/3)
+lt 58
+[ENCODE] 90625000
+input [operator] [target_l] [target_r] (3/3)
+lt 58
+[ENCODE] 90625000
+input [operator] [target_l] [target_r] (1/3)
+lt 64
+[ENCODE] 100000000
+input [operator] [target_l] [target_r] (2/3)
+lt 64
+[ENCODE] 100000000
+input [operator] [target_l] [target_r] (3/3)
+lt 64
+[ENCODE] 100000000
+###########   Major Time  ##########
+[Time] uniform encoding: 13366.7 ms
+[Time] build sieve bit vector: 1717.17 ms
+[Time] initialize RT: 1000.09 ms
+[Time] encode query: 0.00153143 ms
+[Time] transfer sieve bit vector: 53.5081 ms
+####################################
+[INFO] 0 face merge, other skipped.
+0 < x < 0
+0 < x < 0
+0 < x < 0
+[INFO] 0 face scan, other skipped.
+[INFO] 0 face scan skipped for the same compares[0] and compares[1].
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.00292969 ms
+[Time] data sieving: 0.0910645 ms
+[Time] merge: 0.0151367 ms
+[Time] refine: 0.00195312 ms
+[Time] total scan: 0.133057 ms
+[Time] transfer result back to memory: 0.5271 ms
+[Time] total time: 0.660156 ms
+##############################
+
+[CHECK]hit 0/0
+[CHECK] check final result done.
+
+bindex->areaStartValues[1]=6250000, comapre[1]: 10937500 12500000
+bindex->areaStartValues[1]=6250000, comapre[0]: 10937500 12500000
+bindex->areaStartValues[1]=6250000, comapre[2]: 10937500 12500000
+10937500 < x < 12500000
+10937500 < x < 12500000
+10937500 < x < 12500000
+[Prepared predicate] MS = 0, predicate: 10937499.000000 12500000.000000 -1.000000 10937500.000000 -1.000000 10937500.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 12500000.000000 10937499.000000 12500000.000000 -1.000000 10937500.000000 
+direction = 0
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 12500000.000000 -1.000000 12500000.000000 10937499.000000 12500000.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.000645
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0183105 ms
+[Time] data sieving: 0.281006 ms
+[Time] merge: 0.0498047 ms
+[Time] refine: 0.496094 ms
+[Time] total scan: 0.925049 ms
+[Time] transfer result back to memory: 0.48999 ms
+[Time] total time: 1.41504 ms
+##############################
+
+[CHECK]hit 130485/130485
+[CHECK] check final result done.
+
+bindex->areaStartValues[3]=18750000, comapre[1]: 18750000 20312500
+bindex->areaStartValues[3]=18750000, comapre[0]: 18750000 20312500
+bindex->areaStartValues[3]=18750000, comapre[2]: 18750000 20312500
+18750000 < x < 20312500
+18750000 < x < 20312500
+18750000 < x < 20312500
+[Prepared predicate] MS = 0, predicate: 18749999.000000 20312500.000000 -1.000000 20312500.000000 -1.000000 20312500.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 18750000.000000 18749999.000000 20312500.000000 -1.000000 20312500.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 18750000.000000 -1.000000 18750000.000000 18749999.000000 20312500.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.001789
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0200195 ms
+[Time] data sieving: 0.262939 ms
+[Time] merge: 0.0490723 ms
+[Time] refine: 0.573975 ms
+[Time] total scan: 0.929199 ms
+[Time] transfer result back to memory: 0.48584 ms
+[Time] total time: 1.41504 ms
+##############################
+
+[CHECK]hit 838288/838288
+[CHECK] check final result done.
+
+bindex->areaStartValues[4]=25000000, comapre[0]: 29687500 31250000
+bindex->areaStartValues[4]=25000000, comapre[1]: 29687500 31250000
+bindex->areaStartValues[4]=25000000, comapre[2]: 29687500 31250000
+29687500 < x < 31250000
+29687500 < x < 31250000
+29687500 < x < 31250000
+[Prepared predicate] MS = 0, predicate: 29687499.000000 31250000.000000 -1.000000 29687500.000000 -1.000000 29687500.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 31250000.000000 29687499.000000 31250000.000000 -1.000000 29687500.000000 
+direction = 0
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 31250000.000000 -1.000000 31250000.000000 29687499.000000 31250000.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.004353
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0168457 ms
+[Time] data sieving: 0.304199 ms
+[Time] merge: 0.0498047 ms
+[Time] refine: 0.697021 ms
+[Time] total scan: 1.20508 ms
+[Time] transfer result back to memory: 0.490967 ms
+[Time] total time: 1.69604 ms
+##############################
+
+[CHECK]hit 2616395/2616395
+[CHECK] check final result done.
+
+bindex->areaStartValues[6]=37500000, comapre[1]: 37500000 40625000
+bindex->areaStartValues[6]=37500000, comapre[2]: 37500000 40625000
+bindex->areaStartValues[6]=37500000, comapre[0]: 37500000 40625000
+37500000 < x < 40625000
+37500000 < x < 40625000
+37500000 < x < 40625000
+[Prepared predicate] MS = 0, predicate: 37499999.000000 40625000.000000 -1.000000 40625000.000000 -1.000000 40625000.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 37500000.000000 37499999.000000 40625000.000000 -1.000000 40625000.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 37500000.000000 -1.000000 37500000.000000 37499999.000000 40625000.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.014313
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0187988 ms
+[Time] data sieving: 0.300049 ms
+[Time] merge: 0.0490723 ms
+[Time] refine: 1.33813 ms
+[Time] total scan: 1.76196 ms
+[Time] transfer result back to memory: 0.493896 ms
+[Time] total time: 2.25586 ms
+##############################
+
+[CHECK]hit 6703136/6703136
+[CHECK] check final result done.
+
+bindex->areaStartValues[8]=50000000, comapre[1]: 50000000 51562500
+bindex->areaStartValues[8]=50000000, comapre[0]: 50000000 51562500
+bindex->areaStartValues[8]=50000000, comapre[2]: 50000000 51562500
+50000000 < x < 51562500
+50000000 < x < 51562500
+50000000 < x < 51562500
+[Prepared predicate] MS = 0, predicate: 49999999.000000 51562500.000000 -1.000000 51562500.000000 -1.000000 51562500.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 50000000.000000 49999999.000000 51562500.000000 -1.000000 51562500.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 50000000.000000 -1.000000 50000000.000000 49999999.000000 51562500.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.012089
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.026123 ms
+[Time] data sieving: 0.270996 ms
+[Time] merge: 0.0510254 ms
+[Time] refine: 1.28198 ms
+[Time] total scan: 1.64697 ms
+[Time] transfer result back to memory: 0.486816 ms
+[Time] total time: 2.13379 ms
+##############################
+
+[CHECK]hit 13706927/13706927
+[CHECK] check final result done.
+
+bindex->areaStartValues[9]=56250000, comapre[1]: 60937500 62500000
+bindex->areaStartValues[9]=56250000, comapre[0]: 60937500 62500000
+bindex->areaStartValues[9]=56250000, comapre[2]: 60937500 62500000
+60937500 < x < 62500000
+60937500 < x < 62500000
+60937500 < x < 62500000
+[Prepared predicate] MS = 0, predicate: 60937499.000000 62500000.000000 -1.000000 60937500.000000 -1.000000 60937500.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 62500000.000000 60937499.000000 62500000.000000 -1.000000 60937500.000000 
+direction = 0
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 62500000.000000 -1.000000 62500000.000000 60937499.000000 62500000.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.017857
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0219727 ms
+[Time] data sieving: 0.282959 ms
+[Time] merge: 0.0510254 ms
+[Time] refine: 1.55811 ms
+[Time] total scan: 1.96899 ms
+[Time] transfer result back to memory: 0.48584 ms
+[Time] total time: 2.45483 ms
+##############################
+
+[CHECK]hit 22628840/22628840
+[CHECK] check final result done.
+
+bindex->areaStartValues[11]=68750000, comapre[0]: 68750000 70312500
+bindex->areaStartValues[11]=68750000, comapre[1]: 68750000 70312500
+bindex->areaStartValues[11]=68750000, comapre[2]: 68750000 70312500
+68750000 < x < 70312500
+68750000 < x < 70312500
+68750000 < x < 70312500
+[Prepared predicate] MS = 0, predicate: 68749999.000000 70312500.000000 -1.000000 70312500.000000 -1.000000 70312500.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 68750000.000000 68749999.000000 70312500.000000 -1.000000 70312500.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 68750000.000000 -1.000000 68750000.000000 68749999.000000 70312500.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.022663
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0180664 ms
+[Time] data sieving: 0.339111 ms
+[Time] merge: 0.0488281 ms
+[Time] refine: 1.98999 ms
+[Time] total scan: 2.45801 ms
+[Time] transfer result back to memory: 0.48999 ms
+[Time] total time: 2.948 ms
+##############################
+
+[CHECK]hit 34763137/34763137
+[CHECK] check final result done.
+
+bindex->areaStartValues[12]=75000000, comapre[0]: 79687500 81250000
+bindex->areaStartValues[12]=75000000, comapre[2]: 79687500 81250000
+bindex->areaStartValues[12]=75000000, comapre[1]: 79687500 81250000
+79687500 < x < 81250000
+79687500 < x < 81250000
+79687500 < x < 81250000
+[Prepared predicate] MS = 0, predicate: 79687499.000000 81250000.000000 -1.000000 79687500.000000 -1.000000 79687500.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 81250000.000000 79687499.000000 81250000.000000 -1.000000 79687500.000000 
+direction = 0
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 81250000.000000 -1.000000 81250000.000000 79687499.000000 81250000.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.030354
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0180664 ms
+[Time] data sieving: 0.312012 ms
+[Time] merge: 0.052002 ms
+[Time] refine: 2.49512 ms
+[Time] total scan: 2.93823 ms
+[Time] transfer result back to memory: 0.494873 ms
+[Time] total time: 3.43311 ms
+##############################
+
+[CHECK]hit 50602959/50602959
+[CHECK] check final result done.
+
+bindex->areaStartValues[14]=87500000, comapre[1]: 87500000 90625000
+bindex->areaStartValues[14]=87500000, comapre[0]: 87500000 90625000
+bindex->areaStartValues[14]=87500000, comapre[2]: 87500000 90625000
+87500000 < x < 90625000
+87500000 < x < 90625000
+87500000 < x < 90625000
+[Prepared predicate] MS = 0, predicate: 87499999.000000 90625000.000000 -1.000000 90625000.000000 -1.000000 90625000.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 87500000.000000 87499999.000000 90625000.000000 -1.000000 90625000.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 87500000.000000 -1.000000 87500000.000000 87499999.000000 90625000.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.074371
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.019043 ms
+[Time] data sieving: 0.256104 ms
+[Time] merge: 0.0510254 ms
+[Time] refine: 4.92993 ms
+[Time] total scan: 5.302 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 5.78906 ms
+##############################
+
+[CHECK]hit 74430150/74430150
+[CHECK] check final result done.
+
+[INFO] merge face 0 skipped, set it to 0xFF
+[INFO] 0 face merge skipped.
+[INFO] 1 face merge skipped.
+[INFO] 2 face merge skipped.
+0 < x < 100000000
+0 < x < 100000000
+0 < x < 100000000
+[INFO] 0 face scan skipped.
+[INFO] 1 face scan skipped.
+[INFO] 2 face scan skipped.
+total selectivity: 0.000000
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.00488281 ms
+[Time] data sieving: 0.14502 ms
+[Time] merge: 0.0290527 ms
+[Time] refine: 0.0119629 ms
+[Time] total scan: 0.270996 ms
+[Time] transfer result back to memory: 0.48999 ms
+[Time] total time: 0.760986 ms
+##############################
+
+[CHECK]hit 100000000/100000000
+[CHECK] check final result done.
+

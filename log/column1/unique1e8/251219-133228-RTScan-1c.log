@@ -1,0 +1,331 @@
+N = 100000000
+DISTRIBUTION: 0
+initing data by random
+Build the bindex structure 0...
+Bindex data min: 0  max: 99999999
+
+Build the bindex structure 1...
+Bindex data min: 0  max: 99999999
+
+Build the bindex structure 2...
+Bindex data min: 0  max: 99999999
+
+[OptiX]initializeOptix begin...
+max ray num:                5000000x5000000x1
+data num:                   100000000
+aabb_width                  20.000000
+[OptiX] ray_interval: 20.000000
+[OptiX] range: 0 99999999 0 99999999 0 99999999 
+epsilon: 32
+[OptiX] PRIMITIVE_TYPE: Cube
+Final GAS size: 1367.615601 MB
+[Time] initializeOptix: 250.289 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 0
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 10000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 20000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 30000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 40000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 50000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 60000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 70000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 80000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 90000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 100000000
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+lt time: 0.000000 ms
+[INFO] 0 face scan skipped for the same compares[0] and compares[1].
+total selectivity: 0.000000
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.00195312 ms
+[Time] total scan: 0.0109863 ms
+[Time] transfer result back to memory: 0.511963 ms
+[Time] total time: 0.522949 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 0/0
+[CHECK]check final result done.
+
+area [12]
+comapre[0]: 10000000 10156250
+copy time: 0.096000 ms
+lt time: 0.101000 ms
+[Prepared predicate]: 9999999 10156250 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.001563
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.166992 ms
+[Time] total scan: 0.290039 ms
+[Time] transfer result back to memory: 0.486084 ms
+[Time] total time: 0.776123 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 10000000/10000000
+[CHECK]check final result done.
+
+area [25]
+comapre[0]: 20000000 20312500
+copy time: 0.033000 ms
+lt time: 0.037000 ms
+[Prepared predicate]: 19999999 20312500 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.003125
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.183838 ms
+[Time] total scan: 0.243164 ms
+[Time] transfer result back to memory: 0.486084 ms
+[Time] total time: 0.729248 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 20000000/20000000
+[CHECK]check final result done.
+
+area [38]
+comapre[0]: 29687500 30000000
+copy time: 0.098000 ms
+lt time: 0.100000 ms
+[Prepared predicate]: 29687499 30000000 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.003125
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.194092 ms
+[Time] total scan: 0.316895 ms
+[Time] transfer result back to memory: 0.486816 ms
+[Time] total time: 0.803711 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 30000000/30000000
+[CHECK]check final result done.
+
+area [51]
+comapre[0]: 39843750 40000000
+copy time: 0.101000 ms
+lt time: 0.105000 ms
+[Prepared predicate]: 39843749 40000000 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.001563
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.182861 ms
+[Time] total scan: 0.310791 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 0.797852 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 40000000/40000000
+[CHECK]check final result done.
+
+area [64]
+comapre[0]: 50000000 50000000
+copy time: 0.100000 ms
+lt time: 0.104000 ms
+[INFO] 0 face scan skipped for the same compares[0] and compares[1].
+total selectivity: 0.000000
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.00292969 ms
+[Time] total scan: 0.132812 ms
+[Time] transfer result back to memory: 0.489014 ms
+[Time] total time: 0.621826 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 50000000/50000000
+[CHECK]check final result done.
+
+area [76]
+comapre[0]: 60000000 60156250
+copy time: 0.102000 ms
+lt time: 0.106000 ms
+[Prepared predicate]: 59999999 60156250 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.001563
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.187012 ms
+[Time] total scan: 0.314941 ms
+[Time] transfer result back to memory: 0.488037 ms
+[Time] total time: 0.802979 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 60000000/60000000
+[CHECK]check final result done.
+
+area [89]
+comapre[0]: 70000000 70312500
+copy time: 0.101000 ms
+lt time: 0.105000 ms
+[Prepared predicate]: 69999999 70312500 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.003125
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.207031 ms
+[Time] total scan: 0.335938 ms
+[Time] transfer result back to memory: 0.486816 ms
+[Time] total time: 0.822754 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 70000000/70000000
+[CHECK]check final result done.
+
+area [102]
+comapre[0]: 79687500 80000000
+copy time: 0.100000 ms
+lt time: 0.105000 ms
+[Prepared predicate]: 79687499 80000000 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.003125
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.207031 ms
+[Time] total scan: 0.336914 ms
+[Time] transfer result back to memory: 0.486816 ms
+[Time] total time: 0.82373 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 80000000/80000000
+[CHECK]check final result done.
+
+area [115]
+comapre[0]: 89843750 90000000
+copy time: 0.101000 ms
+lt time: 0.104000 ms
+[Prepared predicate]: 89843749 90000000 -1 1 -1 1 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.001563
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.177002 ms
+[Time] total scan: 0.302002 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 0.789062 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 90000000/90000000
+[CHECK]check final result done.
+
+lt time: 0.003000 ms
+[INFO] 0 face scan skipped.
+total selectivity: 0.000000
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.00683594 ms
+[Time] total scan: 0.0349121 ms
+[Time] transfer result back to memory: 0.490967 ms
+[Time] total time: 0.525879 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 100000000/100000000
+[CHECK]check final result done.
+

@@ -3,6 +3,11 @@ import os
 import sys
 import numpy as np
 
+
+# export CUDA_HOME=/usr/local/cuda-12.8
+# export PATH=$CUDA_HOME/bin:$PATH
+# export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$LD_LIBRARY_PATH
+
 def RTScan_3c_unique_1e8():
     logtime = time.strftime("%y%m%d-%H%M%S")
     output_file = f"log/column3/unique1e8/{logtime}-RTScan.log"
@@ -350,7 +355,7 @@ def RTc1_skewed():
 # RTScan_1c_unique_1e8()
 # RTScan_2c_unique_1e8()
 # RTScan_3c_unique_1e8()
-RTScan_3c_skewed(encode=1) # ENCODE
+# RTScan_3c_skewed(encode=1) # ENCODE
 # RTScan_3c_skewed(encode=0)
 # RTScan_3c_2p6()
 # RTScan_3c_2p6_encoding() # ENCODE
@@ -371,7 +376,7 @@ RTScan_3c_skewed(encode=1) # ENCODE
 # Only scan one column a time. The time for scanning three columns is the sum of the time for scanning one column three times, 
 # plus the time taken to merge result bit vectors for each column.
 # RTc1_1c_2p32()
-# RTc1_skewed()
+RTc1_skewed()
 
 
 # BinDex_CUDA

@@ -93,27 +93,27 @@ rtc1: rtc1.cpp rt.h ./bin/librt_cuda.a timer.h $(optix-lib)/librtc1.a
 
 $(optix-lib)/librtscan.a: $(rt-scan-srcs) $(sutil-src)
 	cd $(rt-scan-build) && \
-	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-7 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=1 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D SMALL_DATA_RANGE=$(SMALL_DATA_RANGE) && \
+	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-12 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=1 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D SMALL_DATA_RANGE=$(SMALL_DATA_RANGE) && \
 	make
 
 $(optix-lib)/librtscan_2c.a: $(rtscan-2c-srcs) $(sutil-src)
 	cd $(rt-scan-build) && \
-	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-7 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=2 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) && \
+	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-12 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=2 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) && \
 	make
 
 $(optix-lib)/librtscan_interval_spacing.a: $(rtscan-interval-spacing-srcs) $(sutil-src)
 	cd $(rt-scan-build) && \
-	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-7 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=3 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D PRIMITIVE_TYPE=$(PRIMITIVE_TYPE) && \
+	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-12 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=3 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D PRIMITIVE_TYPE=$(PRIMITIVE_TYPE) && \
 	make
 
 $(optix-lib)/librtc3.a: $(rtc3-srcs) $(sutil-src)
 	cd $(rt-scan-build) && \
-	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-7 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=4 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D PRIMITIVE_TYPE=$(PRIMITIVE_TYPE) && \
+	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-12 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=4 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D PRIMITIVE_TYPE=$(PRIMITIVE_TYPE) && \
 	make
 
 $(optix-lib)/librtc1.a: $(rtc1-srcs) $(sutil-src)
 	cd $(rt-scan-build) && \
-	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-7 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=5 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D PRIMITIVE_TYPE=$(PRIMITIVE_TYPE) && \
+	cmake ../src/ -D CMAKE_C_COMPILER=/usr/bin/gcc-12 -D CMAKE_BUILD_TYPE=$(BUILD_TYPE) -D RT_MODE=5 -D DEBUG_ISHIT_CMP_RAY=$(DEBUG_ISHIT_CMP_RAY) -D DEBUG_INFO=$(DEBUG_INFO) -D PRIMITIVE_TYPE=$(PRIMITIVE_TYPE) && \
 	make
 
 clean:

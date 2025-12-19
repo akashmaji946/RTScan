@@ -1,0 +1,93 @@
+N = 100000000, DISTRIBUTION: 0, K: 128
+initing data from data/zipf1.5_data_1e8_3.dat
+[CHECK] col 0  first num: 1  last num: 2
+[CHECK] col 1  first num: 7  last num: 1073
+[CHECK] col 2  first num: 2  last num: 1
+[+] encoding column 0
+[+] report Map: 304369
+[+] intervalPerObject: 1
+[+] set encodeMap
+[+] reset dataset
+
+[+] encoding column 1
+[+] report Map: 304364
+[+] intervalPerObject: 1
+[+] set encodeMap
+[+] reset dataset
+
+[+] encoding column 2
+[+] report Map: 303864
+[+] intervalPerObject: 1
+[+] set encodeMap
+[+] reset dataset
+
+Bindex data min: 0  max: 99999999
+Set areaStartValues[0]: 1374.85
+Build FV[0]: 3345.83
+Bindex data min: 0  max: 99999999
+Set areaStartValues[1]: 1492.97
+Build FV[1]: 3220.65
+Bindex data min: 0  max: 99999999
+Set areaStartValues[2]: 1772.9
+Build FV[2]: 3283.28
+[Mem] Uniform Encoding CPU memery used(MB): 414.188
+[Mem] Sieve Bit Vector used(MB): 4572.69
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  83334.000000
+ray_interval                83334.000000
+[OptiX] range: 0 99999999 0 99999999 0 99999999 
+epsilon: 0
+Final GAS size: 1691.663818 MB
+[Time] initializeOptix: 440.125 ms
+[Time] transferBasicData: 206.742 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 3998
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 1
+input [operator] [target_l] [target_r] (1/3)
+lt 59
+[ENCODE] 89992664
+input [operator] [target_l] [target_r] (2/3)
+lt 59
+[ENCODE] 89985013
+input [operator] [target_l] [target_r] (3/3)
+lt 59
+[ENCODE] 89990394
+###########   Major Time  ##########
+[Time] uniform encoding: 11792.4 ms
+[Time] build sieve bit vector: 15084.3 ms
+[Time] initialize RT: 1006.71 ms
+[Time] encode query: 0.00805664 ms
+[Time] transfer sieve bit vector: 499.865 ms
+####################################
+bindex->areaStartValues[115]=89809572, comapre[1]: 89809572 89985013
+bindex->areaStartValues[115]=89816325, comapre[0]: 89816325 89992664
+bindex->areaStartValues[115]=89814897, comapre[2]: 89814897 89990394
+89816325 < x < 89992664
+89809572 < x < 89985013
+89814897 < x < 89990394
+[Prepared predicate] MS = 0, predicate: 89816324.000000 89992664.000000 -1.000000 89985013.000000 -1.000000 89990394.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: -1.000000 89816325.000000 89809571.000000 89985013.000000 -1.000000 89990394.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: -1.000000 89816325.000000 -1.000000 89809572.000000 89814896.000000 89990394.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.004262
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0146484 ms
+[Time] data sieving: 0.180908 ms
+[Time] merge: 0.0461426 ms
+[Time] refine: 0.721924 ms
+[Time] total scan: 1.04004 ms
+[Time] transfer result back to memory: 0.48999 ms
+[Time] total time: 1.53003 ms
+##############################
+
+[CHECK]hit 72875255/72875255
+[CHECK] check final result done.
+

@@ -1023,7 +1023,7 @@ void get_queries(vector<CODE> &targets, vector<string> &search_cmd,
           timer.commonGetEndTime(16);
           printf("[ENCODE] %u\n", targets[i * bindex_num + bindex_id]);
 #else
-          all_targets[i * bindex_num + bindex_id] = get_target_numbers(cmds[1])[0];
+          targets[i * bindex_num + bindex_id] = get_target_numbers(cmds[1])[0];
 #endif
         } else {
           printf("Error: No operand\n");

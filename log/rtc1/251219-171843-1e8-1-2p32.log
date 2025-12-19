@@ -1,0 +1,313 @@
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+Build the bindex structure 0...
+Bindex data min: 6  max: 4294967251
+
+Build the bindex structure 1...
+Bindex data min: 7  max: 4294967269
+
+Build the bindex structure 2...
+Bindex data min: 63  max: 4294967274
+
+[OptiX]initializeOptix begin...
+max ray num:                18000x18000x1
+data num:                   100000000
+aabb_width                  238610.000000
+[OptiX] ray_interval: 238610.000000
+[OptiX] range: 6 4294967251 7 4294967269 63 4294967274 
+epsilon: 1024
+[OptiX] PRIMITIVE_TYPE: Triangle
+Final GAS size: 2255.103638 MB
+[Time] initializeOptix: 1759.94 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 1
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 429496729
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 858993459
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+input [operator] [target_l] [target_r] (1/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+[INFO] use special eq scan
+dev_predicate: 5 1 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.00512695 ms
+[Time] total scan: 0.00805664 ms
+[Time] transfer result back to memory: 0.489014 ms
+[Time] total time: 0.49707 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 0/0
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 429496729 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 9.75317 ms
+[Time] total scan: 9.77612 ms
+[Time] transfer result back to memory: 0.486816 ms
+[Time] total time: 10.2629 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 10001105/10001105
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 858993459 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 11.2742 ms
+[Time] total scan: 11.2952 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 11.7822 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 20000944/20000944
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 1288490188 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 11.259 ms
+[Time] total scan: 11.282 ms
+[Time] transfer result back to memory: 0.488037 ms
+[Time] total time: 11.77 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 29999172/29999172
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 1717986918 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 12.426 ms
+[Time] total scan: 12.448 ms
+[Time] transfer result back to memory: 0.485107 ms
+[Time] total time: 12.9331 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 39992030/39992030
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 2147483647 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 13.5081 ms
+[Time] total scan: 13.5281 ms
+[Time] transfer result back to memory: 0.489014 ms
+[Time] total time: 14.0171 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 49995701/49995701
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 2576980377 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 14.5811 ms
+[Time] total scan: 14.604 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 15.0911 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 60000897/60000897
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 3006477106 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 15.77 ms
+[Time] total scan: 15.793 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 16.28 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 69998502/69998502
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 3435973836 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 17.0168 ms
+[Time] total scan: 17.0388 ms
+[Time] transfer result back to memory: 0.489014 ms
+[Time] total time: 17.5278 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 79997838/79997838
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 3865470565 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 18.3311 ms
+[Time] total scan: 18.354 ms
+[Time] transfer result back to memory: 0.48999 ms
+[Time] total time: 18.844 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 89996307/89996307
+[CHECK]check final result done.
+
+[INFO] use special eq scan
+dev_predicate: 5 4294967295 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 19.7822 ms
+[Time] total scan: 19.802 ms
+[Time] transfer result back to memory: 0.519043 ms
+[Time] total time: 20.321 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 100000000/100000000
+[CHECK]check final result done.
+

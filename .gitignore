@@ -21,9 +21,9 @@
 .vscode/
 
 # log file
-log/
-*.log
-*.png
+# log/
+# *.log
+# *.png
 
 # optix-scan
 /optix-scan/build

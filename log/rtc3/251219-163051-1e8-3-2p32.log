@@ -1,0 +1,257 @@
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+Build the bindex structure 0...
+Bindex data min: 6  max: 4294967251
+
+Build the bindex structure 1...
+Bindex data min: 7  max: 4294967269
+
+Build the bindex structure 2...
+Bindex data min: 63  max: 4294967274
+
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  10737418.170000
+ray_interval                10737418.170000
+max ray num:                400x400x1
+[OptiX] range: 6 4294967251 7 4294967269 63 4294967274 
+Final GAS size: 2180.898071 MB
+[Time] initializeOptix: 476.592 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 1
+input [operator] [target_l] [target_r] (2/3)
+lt 1
+input [operator] [target_l] [target_r] (3/3)
+lt 1
+input [operator] [target_l] [target_r] (1/3)
+lt 429496729
+input [operator] [target_l] [target_r] (2/3)
+lt 429496729
+input [operator] [target_l] [target_r] (3/3)
+lt 429496729
+input [operator] [target_l] [target_r] (1/3)
+lt 858993459
+input [operator] [target_l] [target_r] (2/3)
+lt 858993459
+input [operator] [target_l] [target_r] (3/3)
+lt 858993459
+input [operator] [target_l] [target_r] (1/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (2/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (3/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (1/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (2/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (3/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (2/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (3/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (1/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (2/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (3/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (1/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (2/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (3/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (1/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (2/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (3/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (1/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (2/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (3/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (1/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (2/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (3/3)
+lt 4294967295
+NUM_QUERIES: 11
+5 1 6 1 62 1 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.136963 ms
+[Time] total scan: 0.136963 ms
+[Time] transfer result back to memory: 0.5 ms
+[Time] total time: 0.636963 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 0/0
+[CHECK]check final result done.
+5 429496729 6 429496729 62 429496729 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.454834 ms
+[Time] total scan: 0.454834 ms
+[Time] transfer result back to memory: 0.486084 ms
+[Time] total time: 0.940918 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 100327/100327
+[CHECK]check final result done.
+5 858993459 6 858993459 62 858993459 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.799072 ms
+[Time] total scan: 0.799072 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 1.28613 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 800691/800691
+[CHECK]check final result done.
+5 1288490188 6 1288490188 62 1288490188 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 1.40405 ms
+[Time] total scan: 1.40405 ms
+[Time] transfer result back to memory: 0.486084 ms
+[Time] total time: 1.89014 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 2701591/2701591
+[CHECK]check final result done.
+5 1717986918 6 1717986918 62 1717986918 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 2.61011 ms
+[Time] total scan: 2.61011 ms
+[Time] transfer result back to memory: 0.487793 ms
+[Time] total time: 3.0979 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 6399991/6399991
+[CHECK]check final result done.
+5 2147483647 6 2147483647 62 2147483647 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 4.88501 ms
+[Time] total scan: 4.88501 ms
+[Time] transfer result back to memory: 0.489014 ms
+[Time] total time: 5.37402 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 12496779/12496779
+[CHECK]check final result done.
+5 2576980377 6 2576980377 62 2576980377 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 8.93896 ms
+[Time] total scan: 8.93896 ms
+[Time] transfer result back to memory: 0.486084 ms
+[Time] total time: 9.42505 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 21598618/21598618
+[CHECK]check final result done.
+5 3006477106 6 3006477106 62 3006477106 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 14.72 ms
+[Time] total scan: 14.72 ms
+[Time] transfer result back to memory: 0.48999 ms
+[Time] total time: 15.21 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 34296724/34296724
+[CHECK]check final result done.
+5 3435973836 6 3435973836 62 3435973836 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 21.3699 ms
+[Time] total scan: 21.3699 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 21.8569 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 51198719/51198719
+[CHECK]check final result done.
+5 3865470565 6 3865470565 62 3865470565 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 33.417 ms
+[Time] total scan: 33.417 ms
+[Time] transfer result back to memory: 0.48877 ms
+[Time] total time: 33.9058 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 72892342/72892342
+[CHECK]check final result done.
+5 4294967295 6 4294967295 62 4294967295 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 42.8762 ms
+[Time] total scan: 42.8762 ms
+[Time] transfer result back to memory: 0.487061 ms
+[Time] total time: 43.3633 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 100000000/100000000
+[CHECK]check final result done.

@@ -1,0 +1,192 @@
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/zipf1.1_data_1e8_3.dat
+[CHECK] col 0  first num: 195  last num: 1343
+[CHECK] col 1  first num: 1331766  last num: 3869022214
+[CHECK] col 2  first num: 164  last num: 140
+Build the bindex structure 0...
+Bindex data min: 1  max: 4294967283
+
+Build the bindex structure 1...
+Bindex data min: 1  max: 4294967051
+
+Build the bindex structure 2...
+Bindex data min: 1  max: 4294966807
+
+[OptiX]initializeOptix begin...
+max ray num:                18000x18000x1
+data num:                   100000000
+aabb_width                  238610.000000
+[OptiX] ray_interval: 238610.000000
+[OptiX] range: 1 4294967283 1 4294967051 1 4294966807 
+epsilon: 1024
+[OptiX] PRIMITIVE_TYPE: Triangle
+Final GAS size: 4091.489136 MB
+[Time] initializeOptix: 1726.98 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 777757940
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+[INFO] use special eq scan
+dev_predicate: 0 777757940 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 68176.5 ms
+[Time] total scan: 68176.5 ms
+[Time] transfer result back to memory: 0.49585 ms
+[Time] total time: 68177 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 89998721/89998721
+[CHECK]check final result done.
+
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/zipf1.3_data_1e8_3.dat
+[CHECK] col 0  first num: 1  last num: 6
+[CHECK] col 1  first num: 15362  last num: 3
+[CHECK] col 2  first num: 25  last num: 1
+Build the bindex structure 0...
+Bindex data min: 1  max: 4294931705
+
+Build the bindex structure 1...
+Bindex data min: 1  max: 4294894686
+
+Build the bindex structure 2...
+Bindex data min: 1  max: 4294964137
+
+[OptiX]initializeOptix begin...
+max ray num:                18000x18000x1
+data num:                   100000000
+aabb_width                  238610.000000
+[OptiX] ray_interval: 238610.000000
+[OptiX] range: 1 4294931705 1 4294894686 1 4294964137 
+epsilon: 1024
+[OptiX] PRIMITIVE_TYPE: Triangle
+Final GAS size: 4052.665649 MB
+[Time] initializeOptix: 1933.4 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 1242
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+[INFO] use special eq scan
+dev_predicate: 0 1242 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 87633.3 ms
+[Time] total scan: 87633.3 ms
+[Time] transfer result back to memory: 0.494141 ms
+[Time] total time: 87633.8 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 89993882/89993882
+[CHECK]check final result done.
+
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/zipf1.5_data_1e8_3.dat
+[CHECK] col 0  first num: 1  last num: 2
+[CHECK] col 1  first num: 7  last num: 1073
+[CHECK] col 2  first num: 2  last num: 1
+Build the bindex structure 0...
+Bindex data min: 1  max: 4294724009
+
+Build the bindex structure 1...
+Bindex data min: 1  max: 4292936805
+
+Build the bindex structure 2...
+Bindex data min: 1  max: 4294842549
+
+[OptiX]initializeOptix begin...
+max ray num:                18000x18000x1
+data num:                   100000000
+aabb_width                  238603.000000
+[OptiX] ray_interval: 238603.000000
+[OptiX] range: 1 4294724009 1 4292936805 1 4294842549 
+epsilon: 1024
+[OptiX] PRIMITIVE_TYPE: Triangle
+Final GAS size: 3869.497070 MB
+[Time] initializeOptix: 1672.82 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 59
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0
+[INFO] use special eq scan
+dev_predicate: 0 59 -1 1 -1 1 
+direction = 1
+ray segment num = 1
+[INFO] compares prepared.
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 88085.8 ms
+[Time] total scan: 88085.8 ms
+[Time] transfer result back to memory: 0.494141 ms
+[Time] total time: 88086.3 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 89992664/89992664
+[CHECK]check final result done.
+
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/normal_data_1e8_3.dat
+[CHECK] col 0  first num: 2147483648  last num: 2147483647
+[CHECK] col 1  first num: 2147483646  last num: 2147483648
+[CHECK] col 2  first num: 2147483649  last num: 2147483647
+Build the bindex structure 0...
+Bindex data min: 2147483642  max: 2147483653
+
+Build the bindex structure 1...
+Bindex data min: 2147483642  max: 2147483653
+
+Build the bindex structure 2...
+Bindex data min: 2147483642  max: 2147483653
+
+[OptiX]initializeOptix begin...
+max ray num:                18000x18000x1
+data num:                   100000000
+aabb_width                  1.000000
+[OptiX] ray_interval: 1.000000
+[OptiX] range: 2147483642 2147483653 2147483642 2147483653 2147483642 2147483653 
+epsilon: 1024
+[OptiX] PRIMITIVE_TYPE: Triangle
+Final GAS size: 2205.180664 MB
+[Time] initializeOptix: 1693.25 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483650
+input [operator] [target_l] [target_r] (2/3)
+eq 0
+input [operator] [target_l] [target_r] (3/3)
+eq 0

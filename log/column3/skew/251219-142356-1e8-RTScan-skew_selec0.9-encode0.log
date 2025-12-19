@@ -1,0 +1,306 @@
+N = 100000000, DISTRIBUTION: 0, K: 128
+initing data from data/zipf1.1_data_1e8_3.dat
+[CHECK] col 0  first num: 195  last num: 1343
+[CHECK] col 1  first num: 1331766  last num: 3869022214
+[CHECK] col 2  first num: 164  last num: 140
+Sort[0]: 4018.34
+Assign[0]: 1253.1
+Bindex data min: 1  max: 4294967283
+Set areaStartValues[0]: 0.016
+Build FV[0]: 3160.12
+Sort[1]: 3824.79
+Assign[1]: 1036.88
+Bindex data min: 1  max: 4294967051
+Set areaStartValues[1]: 0.017
+Build FV[1]: 3217.62
+Sort[2]: 3937.09
+Assign[2]: 1123.42
+Bindex data min: 1  max: 4294966807
+Set areaStartValues[2]: 0.019
+Build FV[2]: 3228.85
+[Mem] Uniform Encoding CPU memery used(MB): 334.891
+[Mem] Sieve Bit Vector used(MB): 4537
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  3579140.000000
+ray_interval                3579140.000000
+[OptiX] range: 1 4294967283 1 4294967051 1 4294966807 
+epsilon: 0
+Final GAS size: 1098.744507 MB
+[Time] initializeOptix: 562.236 ms
+[Time] transferBasicData: 319.307 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 3407.94
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 1
+input [operator] [target_l] [target_r] (1/3)
+lt 777757940
+input [operator] [target_l] [target_r] (2/3)
+lt 777757940
+input [operator] [target_l] [target_r] (3/3)
+lt 777757940
+###########   Major Time  ##########
+[Time] uniform encoding: 0 ms
+[Time] build sieve bit vector: 25303.6 ms
+[Time] initialize RT: 1433.82 ms
+[Time] encode query: 0 ms
+[Time] transfer sieve bit vector: 461.199 ms
+####################################
+bindex->areaStartValues[115]=740062958, comapre[1]: 740062958 777757940
+bindex->areaStartValues[115]=739044323, comapre[0]: 739044323 777757940
+bindex->areaStartValues[115]=738913780, comapre[2]: 738913780 777757940
+739044323 < x < 777757940
+740062958 < x < 777757940
+738913780 < x < 777757940
+[Prepared predicate] MS = 0, predicate: 739044322.000000 777757940.000000 0.000000 777757940.000000 0.000000 777757940.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: 0.000000 739044323.000000 740062957.000000 777757940.000000 0.000000 777757940.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: 0.000000 739044323.000000 0.000000 740062958.000000 738913779.000000 777757940.000000 
+direction = 1
+[INFO] compares prepared.
+total selectivity: 0.000837
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0239258 ms
+[Time] data sieving: 0.266846 ms
+[Time] merge: 0.0461426 ms
+[Time] refine: 58.574 ms
+[Time] total scan: 58.9888 ms
+[Time] transfer result back to memory: 0.609863 ms
+[Time] total time: 59.5986 ms
+##############################
+
+[CHECK]hit 72895115/72895115
+[CHECK] check final result done.
+
+N = 100000000, DISTRIBUTION: 0, K: 128
+initing data from data/zipf1.3_data_1e8_3.dat
+[CHECK] col 0  first num: 1  last num: 6
+[CHECK] col 1  first num: 15362  last num: 3
+[CHECK] col 2  first num: 25  last num: 1
+Sort[0]: 3053.14
+Assign[0]: 1133.5
+Bindex data min: 1  max: 4294931705
+Set areaStartValues[0]: 0.016
+Build FV[0]: 3038.07
+Sort[1]: 2935.75
+Assign[1]: 830.724
+Bindex data min: 1  max: 4294894686
+Set areaStartValues[1]: 0.017
+Build FV[1]: 3179.25
+Sort[2]: 3066.81
+Assign[2]: 911.406
+Bindex data min: 1  max: 4294964137
+Set areaStartValues[2]: 0.017
+Build FV[2]: 3131.38
+[Mem] Uniform Encoding CPU memery used(MB): 335.656
+[Mem] Sieve Bit Vector used(MB): 4555.69
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  3579137.000000
+ray_interval                3579137.000000
+[OptiX] range: 1 4294931705 1 4294894686 1 4294964137 
+epsilon: 0
+Final GAS size: 1150.522705 MB
+[Time] initializeOptix: 457.552 ms
+[Time] transferBasicData: 205.007 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 3460
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 1
+input [operator] [target_l] [target_r] (1/3)
+lt 1242
+input [operator] [target_l] [target_r] (2/3)
+lt 1242
+input [operator] [target_l] [target_r] (3/3)
+lt 1242
+###########   Major Time  ##########
+[Time] uniform encoding: 0 ms
+[Time] build sieve bit vector: 21963.9 ms
+[Time] initialize RT: 1022.28 ms
+[Time] encode query: 0 ms
+[Time] transfer sieve bit vector: 535.602 ms
+####################################
+bindex->areaStartValues[115]=1181, comapre[0]: 1181 1242
+bindex->areaStartValues[115]=1181, comapre[2]: 1181 1242
+bindex->areaStartValues[115]=1178, comapre[1]: 1178 1242
+1181 < x < 1242
+1178 < x < 1242
+1181 < x < 1242
+[Prepared predicate] MS = 0, predicate: 1180.000000 1242.000000 0.000000 1242.000000 0.000000 1242.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: 0.000000 1181.000000 1177.000000 1242.000000 0.000000 1242.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: 0.000000 1181.000000 0.000000 1178.000000 1180.000000 1242.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.000000
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0258789 ms
+[Time] data sieving: 0.2229 ms
+[Time] merge: 0.0461426 ms
+[Time] refine: 169457 ms
+[Time] total scan: 169457 ms
+[Time] transfer result back to memory: 0.499023 ms
+[Time] total time: 169458 ms
+##############################
+
+[CHECK]hit 72890753/72890753
+[CHECK] check final result done.
+
+N = 100000000, DISTRIBUTION: 0, K: 128
+initing data from data/zipf1.5_data_1e8_3.dat
+[CHECK] col 0  first num: 1  last num: 2
+[CHECK] col 1  first num: 7  last num: 1073
+[CHECK] col 2  first num: 2  last num: 1
+Sort[0]: 2475.37
+Assign[0]: 805.837
+Bindex data min: 1  max: 4294724009
+Set areaStartValues[0]: 0.018
+Build FV[0]: 2923.23
+Sort[1]: 2261.33
+Assign[1]: 667.714
+Bindex data min: 1  max: 4292936805
+Set areaStartValues[1]: 0.019
+Build FV[1]: 2871.06
+Sort[2]: 2172.38
+Assign[2]: 763.651
+Bindex data min: 1  max: 4294842549
+Set areaStartValues[2]: 0.017
+Build FV[2]: 2855.87
+[Mem] Uniform Encoding CPU memery used(MB): 335.121
+[Mem] Sieve Bit Vector used(MB): 4572
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  3579036.000000
+ray_interval                3579036.000000
+[OptiX] range: 1 4294724009 1 4292936805 1 4294842549 
+epsilon: 0
+Final GAS size: 1644.331421 MB
+[Time] initializeOptix: 501.634 ms
+[Time] transferBasicData: 205.179 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 3954
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 1
+input [operator] [target_l] [target_r] (1/3)
+lt 59
+input [operator] [target_l] [target_r] (2/3)
+lt 59
+input [operator] [target_l] [target_r] (3/3)
+lt 59
+###########   Major Time  ##########
+[Time] uniform encoding: 0 ms
+[Time] build sieve bit vector: 18325.4 ms
+[Time] initialize RT: 1064.41 ms
+[Time] encode query: 0 ms
+[Time] transfer sieve bit vector: 480.695 ms
+####################################
+bindex->areaStartValues[115]=57, comapre[0]: 57 59
+bindex->areaStartValues[115]=57, comapre[1]: 57 59
+bindex->areaStartValues[115]=57, comapre[2]: 57 59
+57 < x < 59
+57 < x < 59
+57 < x < 59
+[Prepared predicate] MS = 0, predicate: 56.000000 59.000000 0.000000 59.000000 0.000000 59.000000 
+direction = 1
+[INFO] compares prepared.
+[Prepared predicate] MS = 1, predicate: 0.000000 57.000000 56.000000 59.000000 0.000000 59.000000 
+direction = 2
+[INFO] compares prepared.
+[Prepared predicate] MS = 2, predicate: 0.000000 57.000000 0.000000 57.000000 56.000000 59.000000 
+direction = 0
+[INFO] compares prepared.
+total selectivity: 0.000000
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.0249023 ms
+[Time] data sieving: 0.243164 ms
+[Time] merge: 0.0539551 ms
+[Time] refine: 174712 ms
+[Time] total scan: 174712 ms
+[Time] transfer result back to memory: 0.498047 ms
+[Time] total time: 174712 ms
+##############################
+
+[CHECK]hit 72875255/72875255
+[CHECK] check final result done.
+
+N = 100000000, DISTRIBUTION: 0, K: 128
+initing data from data/normal_data_1e8_3.dat
+[CHECK] col 0  first num: 2147483648  last num: 2147483647
+[CHECK] col 1  first num: 2147483646  last num: 2147483648
+[CHECK] col 2  first num: 2147483649  last num: 2147483647
+Sort[0]: 1284.1
+Assign[0]: 386.738
+Bindex data min: 2147483642  max: 2147483653
+Set areaStartValues[0]: 0.017
+Build FV[0]: 3238.62
+Sort[1]: 1335.21
+Assign[1]: 270.833
+Bindex data min: 2147483642  max: 2147483653
+Set areaStartValues[1]: 0.022
+Build FV[1]: 3399.74
+Sort[2]: 1262.38
+Assign[2]: 260.36
+Bindex data min: 2147483642  max: 2147483653
+Set areaStartValues[2]: 0.016
+Build FV[2]: 3320.52
+[Mem] Uniform Encoding CPU memery used(MB): 335.055
+[Mem] Sieve Bit Vector used(MB): 4572.06
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  1.000000
+ray_interval                1.000000
+[OptiX] range: 2147483642 2147483653 2147483642 2147483653 2147483642 2147483653 
+epsilon: 0
+Final GAS size: 762.940186 MB
+[Time] initializeOptix: 350.396 ms
+[Time] transferBasicData: 211.987 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 3072
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 1
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483650
+input [operator] [target_l] [target_r] (2/3)
+lt 2147483650
+input [operator] [target_l] [target_r] (3/3)
+lt 2147483650
+###########   Major Time  ##########
+[Time] uniform encoding: 0 ms
+[Time] build sieve bit vector: 15282.8 ms
+[Time] initialize RT: 913.865 ms
+[Time] encode query: 0 ms
+[Time] transfer sieve bit vector: 471.551 ms
+####################################
+bindex->areaStartValues[126]=2147483650, comapre[0]: 2147483650 2147483650
+bindex->areaStartValues[126]=2147483650, comapre[1]: 2147483650 2147483650
+bindex->areaStartValues[126]=2147483650, comapre[2]: 2147483650 2147483650
+2147483650 < x < 2147483650
+2147483650 < x < 2147483650
+2147483650 < x < 2147483650
+[INFO] 0 face scan skipped for the same compares[0] and compares[1].
+[INFO] 1 face scan skipped for the same compares[0] and compares[1].
+[INFO] 2 face scan skipped for the same compares[0] and compares[1].
+total selectivity: 0.000000
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0.00512695 ms
+[Time] data sieving: 0.251953 ms
+[Time] merge: 0.0480957 ms
+[Time] refine: 0.00610352 ms
+[Time] total scan: 0.326904 ms
+[Time] transfer result back to memory: 0.485107 ms
+[Time] total time: 0.812012 ms
+##############################
+
+[CHECK]hit 93328056/93328056
+[CHECK] check final result done.
+

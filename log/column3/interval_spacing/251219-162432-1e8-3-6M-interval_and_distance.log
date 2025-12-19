@@ -1,0 +1,580 @@
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 894785.750000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 351.288 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 2.59186 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 894785.750000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 250.821 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 2.23154 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 894785.750000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 250.929 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 1.98215 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 894785.750000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 248.711 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 1.8104 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 894785.750000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 253.056 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 1.62395 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 1789570.500000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 251.656 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.745105 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 1789570.500000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 249.78 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.670093 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 1789570.500000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 251.584 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.591602 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 1789570.500000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 255.565 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.555896 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 1789570.500000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 252.225 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.472803 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 2684355.250000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 251.327 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.4797 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 2684355.250000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 304.647 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.477905 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 2684355.250000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 259.871 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.374646 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 2684355.250000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 251.65 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.342493 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 2684355.250000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 251.61 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.314648 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 3579140.000000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 249.685 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.238904 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 3579140.000000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 263.268 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.217346 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 3579140.000000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 268.87 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.1776 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 3579140.000000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 250.149 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.161609 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+
+N = 100000000
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+[OptiX] initializeOptix begin...
+[OptiX] ray_interval: 3579140.000000
+max ray num:                1200x1200x1
+data num:                   100000000
+system cpu num is           24
+system enable cpu num is    24
+THREAD_NUM is               22
+aabb_width                  3579140.000000
+PRIMITIVE_TYPE:             2
+[OptiX] range: 14 4294967282 14 4294967282 14 4294967282 
+Final GAS size: 3078.173950 MB
+[Time] initializeOptix: 249.775 ms
+[OptiX] initializeOptix end
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.1526 ms
+[Time] total scan: 0 ms
+[Time] transfer result back to memory: 0 ms
+[Time] total time: 0 ms
+##############################
+

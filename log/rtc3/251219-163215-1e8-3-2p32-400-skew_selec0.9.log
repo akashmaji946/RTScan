@@ -1,0 +1,193 @@
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/zipf1.1_data_1e8_3.dat
+[CHECK] col 0  first num: 195  last num: 1343
+[CHECK] col 1  first num: 1331766  last num: 3869022214
+[CHECK] col 2  first num: 164  last num: 140
+Build the bindex structure 0...
+Bindex data min: 1  max: 4294967283
+
+Build the bindex structure 1...
+Bindex data min: 1  max: 4294967051
+
+Build the bindex structure 2...
+Bindex data min: 1  max: 4294966807
+
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  10737418.205000
+ray_interval                10737418.205000
+max ray num:                400x400x1
+[OptiX] range: 1 4294967283 1 4294967051 1 4294966807 
+Final GAS size: 1025.461060 MB
+[Time] initializeOptix: 425.208 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 777757940
+input [operator] [target_l] [target_r] (2/3)
+lt 777757940
+input [operator] [target_l] [target_r] (3/3)
+lt 777757940
+NUM_QUERIES: 1
+0 777757940 0 777757940 0 777757940 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 57022.7 ms
+[Time] total scan: 57022.7 ms
+[Time] transfer result back to memory: 0.496826 ms
+[Time] total time: 57023.2 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 72895115/72895115
+[CHECK]check final result done.
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/zipf1.3_data_1e8_3.dat
+[CHECK] col 0  first num: 1  last num: 6
+[CHECK] col 1  first num: 15362  last num: 3
+[CHECK] col 2  first num: 25  last num: 1
+Build the bindex structure 0...
+Bindex data min: 1  max: 4294931705
+
+Build the bindex structure 1...
+Bindex data min: 1  max: 4294894686
+
+Build the bindex structure 2...
+Bindex data min: 1  max: 4294964137
+
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  10737410.340000
+ray_interval                10737410.340000
+max ray num:                400x401x1
+[OptiX] range: 1 4294931705 1 4294894686 1 4294964137 
+Final GAS size: 980.018677 MB
+[Time] initializeOptix: 432.97 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 1242
+input [operator] [target_l] [target_r] (2/3)
+lt 1242
+input [operator] [target_l] [target_r] (3/3)
+lt 1242
+NUM_QUERIES: 1
+0 1242 0 1242 0 1242 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 77498 ms
+[Time] total scan: 77498 ms
+[Time] transfer result back to memory: 0.495117 ms
+[Time] total time: 77498.5 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 72890753/72890753
+[CHECK]check final result done.
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/zipf1.5_data_1e8_3.dat
+[CHECK] col 0  first num: 1  last num: 2
+[CHECK] col 1  first num: 7  last num: 1073
+[CHECK] col 2  first num: 2  last num: 1
+Build the bindex structure 0...
+Bindex data min: 1  max: 4294724009
+
+Build the bindex structure 1...
+Bindex data min: 1  max: 4292936805
+
+Build the bindex structure 2...
+Bindex data min: 1  max: 4294842549
+
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  10737106.370000
+ray_interval                10737106.370000
+max ray num:                400x401x1
+[OptiX] range: 1 4294724009 1 4292936805 1 4294842549 
+Final GAS size: 1616.944092 MB
+[Time] initializeOptix: 626.932 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 59
+input [operator] [target_l] [target_r] (2/3)
+lt 59
+input [operator] [target_l] [target_r] (3/3)
+lt 59
+NUM_QUERIES: 1
+0 59 0 59 0 59 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 76669.9 ms
+[Time] total scan: 76669.9 ms
+[Time] transfer result back to memory: 0.496094 ms
+[Time] total time: 76670.4 ms
+##############################
+
+[CHECK]check final result.
+[CHECK]hit 72875255/72875255
+[CHECK]check final result done.
+N = 100000000
+DISTRIBUTION: 0
+initing data from data/normal_data_1e8_3.dat
+[CHECK] col 0  first num: 2147483648  last num: 2147483647
+[CHECK] col 1  first num: 2147483646  last num: 2147483648
+[CHECK] col 2  first num: 2147483649  last num: 2147483647
+Build the bindex structure 0...
+Bindex data min: 2147483642  max: 2147483653
+
+Build the bindex structure 1...
+Bindex data min: 2147483642  max: 2147483653
+
+Build the bindex structure 2...
+Bindex data min: 2147483642  max: 2147483653
+
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  0.027500
+ray_interval                0.027500
+max ray num:                401x401x1
+[OptiX] range: 2147483642 2147483653 2147483642 2147483653 2147483642 2147483653 
+Final GAS size: 762.940186 MB
+[Time] initializeOptix: 425.36 ms
+[OptiX]initializeOptix end
+BinDex scan...
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483650
+input [operator] [target_l] [target_r] (2/3)
+lt 2147483650
+input [operator] [target_l] [target_r] (3/3)
+lt 2147483650
+NUM_QUERIES: 1
+2147483641 2147483650 2147483641 2147483650 2147483641 2147483650 
+
+###########   Time  ##########
+[Time] query to ray (ray building): 0 ms
+[Time] data sieving: 0 ms
+[Time] merge: 0 ms
+[Time] refine: 0.101074 ms
+[Time] total scan: 0.101074 ms
+[Time] transfer result back to memory: 0.493896 ms
+[Time] total time: 0.594971 ms
+##############################
+
+[CHECK]check final result.
+[ERROR] check error in raw_data[0]= 2147483648 / 2147483646 / 2147483649 
+the correct is 2147483648, but we have 0
+SC[0] = [0,0], MC[0] = [0,0]
+SC[1] = [0,0], MC[1] = [0,0]
+SC[2] = [0,0], MC[2] = [0,0]
+[CHECK]hit 0/1
+[CHECK]check final result done.

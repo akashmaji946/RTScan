@@ -1,0 +1,543 @@
+N = 100000000, DISTRIBUTION: 0, K: 32
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+Sort[0]: 4617.84
+Assign[0]: 1180.81
+Bindex data min: 6  max: 4294967251
+Set areaStartValues[0]: 0.005
+Build FV[0]: 1128.32
+Sort[1]: 4519.3
+Assign[1]: 1249.59
+Bindex data min: 7  max: 4294967269
+Set areaStartValues[1]: 0.005
+Build FV[1]: 999.343
+Sort[2]: 4721.38
+Assign[2]: 1413.45
+Bindex data min: 63  max: 4294967274
+Set areaStartValues[2]: 0.006
+Build FV[2]: 990.616
+[Mem] Uniform Encoding CPU memery used(MB): 333.996
+[Mem] Sieve Bit Vector used(MB): 1106.19
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  3579140.000000
+ray_interval                3579140.000000
+[OptiX] range: 6 4294967251 7 4294967269 63 4294967274 
+epsilon: 0
+Final GAS size: 3078.173706 MB
+[Time] initializeOptix: 499.347 ms
+[Time] transferBasicData: 209.675 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 5388.38
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 11
+input [operator] [target_l] [target_r] (1/3)
+lt 1
+input [operator] [target_l] [target_r] (2/3)
+lt 1
+input [operator] [target_l] [target_r] (3/3)
+lt 1
+input [operator] [target_l] [target_r] (1/3)
+lt 429496729
+input [operator] [target_l] [target_r] (2/3)
+lt 429496729
+input [operator] [target_l] [target_r] (3/3)
+lt 429496729
+input [operator] [target_l] [target_r] (1/3)
+lt 858993459
+input [operator] [target_l] [target_r] (2/3)
+lt 858993459
+input [operator] [target_l] [target_r] (3/3)
+lt 858993459
+input [operator] [target_l] [target_r] (1/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (2/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (3/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (1/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (2/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (3/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (2/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (3/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (1/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (2/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (3/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (1/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (2/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (3/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (1/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (2/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (3/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (1/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (2/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (3/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (1/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (2/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (3/3)
+lt 4294967295
+###########   Major Time  ##########
+[Time] uniform encoding: 0 ms
+[Time] build sieve bit vector: 21110.6 ms
+[Time] initialize RT: 1060.01 ms
+[Time] encode query: 0 ms
+[Time] transfer sieve bit vector: 131.01 ms
+####################################
+[INFO] Search out of boundary, skip all merge.
+[LOG] REDUCED_SCANNING: 0.000000
+bindex->areaStartValues[3]=402617852, comapre[0]: 402617852 429496729
+bindex->areaStartValues[3]=402511651, comapre[1]: 402511651 429496729
+bindex->areaStartValues[3]=402588439, comapre[2]: 402588439 429496729
+scan_selected_compares[0] = 402617852 429496729
+scan_selected_compares[1] = 402511651 429496729
+scan_selected_compares[2] = 402588439 429496729
+[LOG] REDUCED_SCANNING: 0.823480
+bindex->areaStartValues[6]=805290588, comapre[0]: 805290588 858993459
+bindex->areaStartValues[6]=805193410, comapre[1]: 805193410 858993459
+bindex->areaStartValues[6]=805395216, comapre[2]: 805395216 858993459
+scan_selected_compares[0] = 805290588 858993459
+scan_selected_compares[1] = 805193410 858993459
+scan_selected_compares[2] = 805395216 858993459
+[LOG] REDUCED_SCANNING: 0.823934
+bindex->areaStartValues[9]=1208004064, comapre[0]: 1288490188 1342316400
+bindex->areaStartValues[9]=1207830821, comapre[1]: 1288490188 1341911465
+bindex->areaStartValues[9]=1207990202, comapre[2]: 1288490188 1342233729
+scan_selected_compares[0] = 1288490188 1342316400
+scan_selected_compares[1] = 1288490188 1341911465
+scan_selected_compares[2] = 1288490188 1342233729
+[LOG] REDUCED_SCANNING: 0.884782
+bindex->areaStartValues[12]=1610895125, comapre[0]: 1717986918 1745135976
+bindex->areaStartValues[12]=1610338673, comapre[1]: 1717986918 1744555324
+bindex->areaStartValues[12]=1610698179, comapre[2]: 1717986918 1744933370
+scan_selected_compares[0] = 1717986918 1745135976
+scan_selected_compares[1] = 1717986918 1744555324
+scan_selected_compares[2] = 1717986918 1744933370
+[LOG] REDUCED_SCANNING: 0.954480
+bindex->areaStartValues[15]=2013558660, comapre[0]: 2147483647 2147667107
+bindex->areaStartValues[16]=2147225785, comapre[1]: 2147225785 2147483647
+bindex->areaStartValues[15]=2013407337, comapre[2]: 2147483647 2147633485
+scan_selected_compares[0] = 2147483647 2147667107
+scan_selected_compares[1] = 2147225785 2147483647
+scan_selected_compares[2] = 2147483647 2147633485
+[LOG] REDUCED_SCANNING: 0.999725
+bindex->areaStartValues[19]=2550085931, comapre[0]: 2550085931 2576980377
+bindex->areaStartValues[19]=2549775601, comapre[1]: 2549775601 2576980377
+bindex->areaStartValues[19]=2550216827, comapre[2]: 2550216827 2576980377
+scan_selected_compares[0] = 2550085931 2576980377
+scan_selected_compares[1] = 2549775601 2576980377
+scan_selected_compares[2] = 2550216827 2576980377
+[LOG] REDUCED_SCANNING: 0.968948
+bindex->areaStartValues[22]=2952906082, comapre[0]: 2952906082 3006477106
+bindex->areaStartValues[22]=2952636597, comapre[1]: 2952636597 3006477106
+bindex->areaStartValues[22]=2952927815, comapre[2]: 2952927815 3006477106
+scan_selected_compares[0] = 2952906082 3006477106
+scan_selected_compares[1] = 2952636597 3006477106
+scan_selected_compares[2] = 2952927815 3006477106
+[LOG] REDUCED_SCANNING: 0.947412
+bindex->areaStartValues[25]=3355577894, comapre[0]: 3435973836 3489678578
+bindex->areaStartValues[25]=3355222137, comapre[1]: 3435973836 3489281651
+bindex->areaStartValues[25]=3355746932, comapre[2]: 3435973836 3490017916
+scan_selected_compares[0] = 3435973836 3489678578
+scan_selected_compares[1] = 3435973836 3489281651
+scan_selected_compares[2] = 3435973836 3490017916
+[LOG] REDUCED_SCANNING: 0.954554
+bindex->areaStartValues[28]=3758309435, comapre[0]: 3865470565 3892437350
+bindex->areaStartValues[28]=3757963126, comapre[1]: 3865470565 3892159892
+bindex->areaStartValues[28]=3758404020, comapre[2]: 3865470565 3892486980
+scan_selected_compares[0] = 3865470565 3892437350
+scan_selected_compares[1] = 3865470565 3892159892
+scan_selected_compares[2] = 3865470565 3892486980
+[LOG] REDUCED_SCANNING: 0.979417
+[INFO] merge face 0 skipped, set it to 0xFF
+[INFO] 0 face merge skipped.
+[INFO] 1 face merge skipped.
+[INFO] 2 face merge skipped.
+scan_selected_compares[0] = 6 4294967295
+scan_selected_compares[1] = 7 4294967295
+scan_selected_compares[2] = 63 4294967295
+[LOG] REDUCED_SCANNING: 0.000000
+N = 100000000, DISTRIBUTION: 0, K: 64
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+Sort[0]: 4561.2
+Assign[0]: 1205.64
+Bindex data min: 6  max: 4294967251
+Set areaStartValues[0]: 0.008
+Build FV[0]: 1889.26
+Sort[1]: 4599.9
+Assign[1]: 1241.57
+Bindex data min: 7  max: 4294967269
+Set areaStartValues[1]: 0.01
+Build FV[1]: 1756.36
+Sort[2]: 4511.87
+Assign[2]: 1338.14
+Bindex data min: 63  max: 4294967274
+Set areaStartValues[2]: 0.009
+Build FV[2]: 1962.1
+[Mem] Uniform Encoding CPU memery used(MB): 333.703
+[Mem] Sieve Bit Vector used(MB): 2264.25
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  3579140.000000
+ray_interval                3579140.000000
+[OptiX] range: 6 4294967251 7 4294967269 63 4294967274 
+epsilon: 0
+Final GAS size: 3078.173706 MB
+[Time] initializeOptix: 455.427 ms
+[Time] transferBasicData: 206.68 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 5387.75
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 11
+input [operator] [target_l] [target_r] (1/3)
+lt 1
+input [operator] [target_l] [target_r] (2/3)
+lt 1
+input [operator] [target_l] [target_r] (3/3)
+lt 1
+input [operator] [target_l] [target_r] (1/3)
+lt 429496729
+input [operator] [target_l] [target_r] (2/3)
+lt 429496729
+input [operator] [target_l] [target_r] (3/3)
+lt 429496729
+input [operator] [target_l] [target_r] (1/3)
+lt 858993459
+input [operator] [target_l] [target_r] (2/3)
+lt 858993459
+input [operator] [target_l] [target_r] (3/3)
+lt 858993459
+input [operator] [target_l] [target_r] (1/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (2/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (3/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (1/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (2/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (3/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (2/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (3/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (1/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (2/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (3/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (1/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (2/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (3/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (1/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (2/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (3/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (1/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (2/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (3/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (1/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (2/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (3/3)
+lt 4294967295
+###########   Major Time  ##########
+[Time] uniform encoding: 0 ms
+[Time] build sieve bit vector: 23419.5 ms
+[Time] initialize RT: 1015.34 ms
+[Time] encode query: 0 ms
+[Time] transfer sieve bit vector: 265.331 ms
+####################################
+[INFO] Search out of boundary, skip all merge.
+[LOG] REDUCED_SCANNING: 0.000000
+bindex->areaStartValues[6]=402617852, comapre[0]: 402617852 429496729
+bindex->areaStartValues[6]=402588439, comapre[2]: 402588439 429496729
+bindex->areaStartValues[6]=402511651, comapre[1]: 402511651 429496729
+scan_selected_compares[0] = 402617852 429496729
+scan_selected_compares[1] = 402511651 429496729
+scan_selected_compares[2] = 402588439 429496729
+[LOG] REDUCED_SCANNING: 0.823480
+bindex->areaStartValues[12]=805290588, comapre[0]: 858993459 872375643
+bindex->areaStartValues[12]=805193410, comapre[1]: 858993459 872287864
+bindex->areaStartValues[12]=805395216, comapre[2]: 858993459 872607962
+scan_selected_compares[0] = 858993459 872375643
+scan_selected_compares[1] = 858993459 872287864
+scan_selected_compares[2] = 858993459 872607962
+[LOG] REDUCED_SCANNING: 0.954524
+bindex->areaStartValues[19]=1275108805, comapre[0]: 1275108805 1288490188
+bindex->areaStartValues[19]=1274850870, comapre[1]: 1274850870 1288490188
+bindex->areaStartValues[19]=1275115768, comapre[2]: 1275115768 1288490188
+scan_selected_compares[0] = 1275108805 1288490188
+scan_selected_compares[1] = 1274850870 1288490188
+scan_selected_compares[2] = 1275115768 1288490188
+[LOG] REDUCED_SCANNING: 0.968976
+bindex->areaStartValues[25]=1677970664, comapre[0]: 1717986918 1745135976
+bindex->areaStartValues[25]=1677430961, comapre[1]: 1717986918 1744555324
+bindex->areaStartValues[25]=1677764260, comapre[2]: 1717986918 1744933370
+scan_selected_compares[0] = 1717986918 1745135976
+scan_selected_compares[1] = 1717986918 1744555324
+scan_selected_compares[2] = 1717986918 1744933370
+[LOG] REDUCED_SCANNING: 0.954480
+bindex->areaStartValues[31]=2080559333, comapre[0]: 2147483647 2147667107
+bindex->areaStartValues[32]=2147225785, comapre[1]: 2147225785 2147483647
+bindex->areaStartValues[31]=2080497956, comapre[2]: 2147483647 2147633485
+scan_selected_compares[0] = 2147483647 2147667107
+scan_selected_compares[1] = 2147225785 2147483647
+scan_selected_compares[2] = 2147483647 2147633485
+[LOG] REDUCED_SCANNING: 0.999725
+bindex->areaStartValues[38]=2550085931, comapre[0]: 2550085931 2576980377
+bindex->areaStartValues[38]=2549775601, comapre[1]: 2549775601 2576980377
+bindex->areaStartValues[38]=2550216827, comapre[2]: 2550216827 2576980377
+scan_selected_compares[0] = 2550085931 2576980377
+scan_selected_compares[1] = 2549775601 2576980377
+scan_selected_compares[2] = 2550216827 2576980377
+[LOG] REDUCED_SCANNING: 0.968948
+bindex->areaStartValues[44]=2952906082, comapre[0]: 3006477106 3019978761
+bindex->areaStartValues[44]=2952636597, comapre[1]: 3006477106 3019743631
+bindex->areaStartValues[44]=2952927815, comapre[2]: 3006477106 3020119357
+scan_selected_compares[0] = 3006477106 3019978761
+scan_selected_compares[1] = 3006477106 3019743631
+scan_selected_compares[2] = 3006477106 3020119357
+[LOG] REDUCED_SCANNING: 0.986678
+bindex->areaStartValues[51]=3422663801, comapre[0]: 3422663801 3435973836
+bindex->areaStartValues[51]=3422207753, comapre[1]: 3422207753 3435973836
+bindex->areaStartValues[51]=3422829821, comapre[2]: 3422829821 3435973836
+scan_selected_compares[0] = 3422663801 3435973836
+scan_selected_compares[1] = 3422207753 3435973836
+scan_selected_compares[2] = 3422829821 3435973836
+[LOG] REDUCED_SCANNING: 0.988340
+bindex->areaStartValues[57]=3825373147, comapre[0]: 3865470565 3892437350
+bindex->areaStartValues[57]=3825042656, comapre[1]: 3865470565 3892159892
+bindex->areaStartValues[57]=3825492624, comapre[2]: 3865470565 3892486980
+scan_selected_compares[0] = 3865470565 3892437350
+scan_selected_compares[1] = 3865470565 3892159892
+scan_selected_compares[2] = 3865470565 3892486980
+[LOG] REDUCED_SCANNING: 0.979417
+[INFO] merge face 0 skipped, set it to 0xFF
+[INFO] 0 face merge skipped.
+[INFO] 1 face merge skipped.
+[INFO] 2 face merge skipped.
+scan_selected_compares[0] = 6 4294967295
+scan_selected_compares[1] = 7 4294967295
+scan_selected_compares[2] = 63 4294967295
+[LOG] REDUCED_SCANNING: 0.000000
+N = 100000000, DISTRIBUTION: 0, K: 128
+initing data from data/uniform_data_1e8_3.dat
+[CHECK] col 0  first num: 1059935401  last num: 3838255903
+[CHECK] col 1  first num: 3339621877  last num: 3481260771
+[CHECK] col 2  first num: 3644479909  last num: 103823194
+Sort[0]: 4603.81
+Assign[0]: 1299.07
+Bindex data min: 6  max: 4294967251
+Set areaStartValues[0]: 0.018
+Build FV[0]: 3135.56
+Sort[1]: 4549.35
+Assign[1]: 1196.7
+Bindex data min: 7  max: 4294967269
+Set areaStartValues[1]: 0.02
+Build FV[1]: 3211.89
+Sort[2]: 4609.45
+Assign[2]: 1120.32
+Bindex data min: 63  max: 4294967274
+Set areaStartValues[2]: 0.021
+Build FV[2]: 3261.09
+[Mem] Uniform Encoding CPU memery used(MB): 335.242
+[Mem] Sieve Bit Vector used(MB): 4584.38
+[OptiX]initializeOptix begin...
+data num:                   100000000
+aabb_width                  3579140.000000
+ray_interval                3579140.000000
+[OptiX] range: 6 4294967251 7 4294967269 63 4294967274 
+epsilon: 0
+Final GAS size: 3078.173706 MB
+[Time] initializeOptix: 634.558 ms
+[Time] transferBasicData: 208.889 ms
+[OptiX]initializeOptix end
+[Mem] RT used(MB): 5376.5
+[Mem] Result Bit Vector used(MB): 36
+[LOG] Number of queries: 11
+input [operator] [target_l] [target_r] (1/3)
+lt 1
+input [operator] [target_l] [target_r] (2/3)
+lt 1
+input [operator] [target_l] [target_r] (3/3)
+lt 1
+input [operator] [target_l] [target_r] (1/3)
+lt 429496729
+input [operator] [target_l] [target_r] (2/3)
+lt 429496729
+input [operator] [target_l] [target_r] (3/3)
+lt 429496729
+input [operator] [target_l] [target_r] (1/3)
+lt 858993459
+input [operator] [target_l] [target_r] (2/3)
+lt 858993459
+input [operator] [target_l] [target_r] (3/3)
+lt 858993459
+input [operator] [target_l] [target_r] (1/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (2/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (3/3)
+lt 1288490188
+input [operator] [target_l] [target_r] (1/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (2/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (3/3)
+lt 1717986918
+input [operator] [target_l] [target_r] (1/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (2/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (3/3)
+lt 2147483647
+input [operator] [target_l] [target_r] (1/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (2/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (3/3)
+lt 2576980377
+input [operator] [target_l] [target_r] (1/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (2/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (3/3)
+lt 3006477106
+input [operator] [target_l] [target_r] (1/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (2/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (3/3)
+lt 3435973836
+input [operator] [target_l] [target_r] (1/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (2/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (3/3)
+lt 3865470565
+input [operator] [target_l] [target_r] (1/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (2/3)
+lt 4294967295
+input [operator] [target_l] [target_r] (3/3)
+lt 4294967295
+###########   Major Time  ##########
+[Time] uniform encoding: 0 ms
+[Time] build sieve bit vector: 27563.2 ms
+[Time] initialize RT: 1197.41 ms
+[Time] encode query: 0 ms
+[Time] transfer sieve bit vector: 520.5 ms
+####################################
+[INFO] Search out of boundary, skip all merge.
+[LOG] REDUCED_SCANNING: 0.000000
+bindex->areaStartValues[12]=402617852, comapre[0]: 429496729 436146270
+bindex->areaStartValues[12]=402511651, comapre[1]: 429496729 436090245
+bindex->areaStartValues[12]=402588439, comapre[2]: 429496729 436107619
+scan_selected_compares[0] = 429496729 436146270
+scan_selected_compares[1] = 429496729 436090245
+scan_selected_compares[2] = 429496729 436107619
+[LOG] REDUCED_SCANNING: 0.955163
+bindex->areaStartValues[25]=838803352, comapre[0]: 858993459 872375643
+bindex->areaStartValues[25]=838743123, comapre[1]: 858993459 872287864
+bindex->areaStartValues[25]=839010164, comapre[2]: 858993459 872607962
+scan_selected_compares[0] = 858993459 872375643
+scan_selected_compares[1] = 858993459 872287864
+scan_selected_compares[2] = 858993459 872607962
+[LOG] REDUCED_SCANNING: 0.954524
+bindex->areaStartValues[38]=1275108805, comapre[0]: 1275108805 1288490188
+bindex->areaStartValues[38]=1274850870, comapre[1]: 1274850870 1288490188
+bindex->areaStartValues[38]=1275115768, comapre[2]: 1275115768 1288490188
+scan_selected_compares[0] = 1275108805 1288490188
+scan_selected_compares[1] = 1274850870 1288490188
+scan_selected_compares[2] = 1275115768 1288490188
+[LOG] REDUCED_SCANNING: 0.968976
+bindex->areaStartValues[51]=1711612504, comapre[0]: 1711612504 1717986918
+bindex->areaStartValues[51]=1710988801, comapre[1]: 1710988801 1717986918
+bindex->areaStartValues[51]=1711311725, comapre[2]: 1711311725 1717986918
+scan_selected_compares[0] = 1711612504 1717986918
+scan_selected_compares[1] = 1710988801 1717986918
+scan_selected_compares[2] = 1711311725 1717986918
+[LOG] REDUCED_SCANNING: 0.988376
+bindex->areaStartValues[63]=2114078282, comapre[0]: 2147483647 2147667107
+bindex->areaStartValues[64]=2147225785, comapre[1]: 2147225785 2147483647
+bindex->areaStartValues[63]=2114044751, comapre[2]: 2147483647 2147633485
+scan_selected_compares[0] = 2147483647 2147667107
+scan_selected_compares[1] = 2147225785 2147483647
+scan_selected_compares[2] = 2147483647 2147633485
+[LOG] REDUCED_SCANNING: 0.999725
+bindex->areaStartValues[76]=2550085931, comapre[0]: 2576980377 2583677528
+bindex->areaStartValues[76]=2549775601, comapre[1]: 2576980377 2583301249
+bindex->areaStartValues[76]=2550216827, comapre[2]: 2576980377 2583727700
+scan_selected_compares[0] = 2576980377 2583677528
+scan_selected_compares[1] = 2576980377 2583301249
+scan_selected_compares[2] = 2576980377 2583727700
+[LOG] REDUCED_SCANNING: 0.992369
+bindex->areaStartValues[89]=2986446003, comapre[0]: 3006477106 3019978761
+bindex->areaStartValues[89]=2986195465, comapre[1]: 3006477106 3019743631
+bindex->areaStartValues[89]=2986557465, comapre[2]: 3006477106 3020119357
+scan_selected_compares[0] = 3006477106 3019978761
+scan_selected_compares[1] = 3006477106 3019743631
+scan_selected_compares[2] = 3006477106 3020119357
+[LOG] REDUCED_SCANNING: 0.986678
+bindex->areaStartValues[102]=3422663801, comapre[0]: 3422663801 3435973836
+bindex->areaStartValues[102]=3422207753, comapre[1]: 3422207753 3435973836
+bindex->areaStartValues[102]=3422829821, comapre[2]: 3422829821 3435973836
+scan_selected_compares[0] = 3422663801 3435973836
+scan_selected_compares[1] = 3422207753 3435973836
+scan_selected_compares[2] = 3422829821 3435973836
+[LOG] REDUCED_SCANNING: 0.988340
+bindex->areaStartValues[115]=3858921474, comapre[0]: 3858921474 3865470565
+bindex->areaStartValues[115]=3858657001, comapre[1]: 3858657001 3865470565
+bindex->areaStartValues[115]=3858996069, comapre[2]: 3858996069 3865470565
+scan_selected_compares[0] = 3858921474 3865470565
+scan_selected_compares[1] = 3858657001 3865470565
+scan_selected_compares[2] = 3858996069 3865470565
+[LOG] REDUCED_SCANNING: 0.994877
+[INFO] merge face 0 skipped, set it to 0xFF
+[INFO] 0 face merge skipped.
+[INFO] 1 face merge skipped.
+[INFO] 2 face merge skipped.
+scan_selected_compares[0] = 6 4294967295
+scan_selected_compares[1] = 7 4294967295
+scan_selected_compares[2] = 63 4294967295
+[LOG] REDUCED_SCANNING: 0.000000
